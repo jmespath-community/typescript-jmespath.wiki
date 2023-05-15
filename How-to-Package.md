@@ -7,6 +7,12 @@ Then run unit-tests:
 git pristine && npm run install && npx jest --coverage
 ```
 
+Update the package version:
+
+```sh
+npm update <minor|patch>
+```
+
 Produce and publish the package:
 
 ```sh
