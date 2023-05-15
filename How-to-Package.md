@@ -16,7 +16,7 @@ npm version <minor|patch>
 Produce and publish the package:
 
 ```sh
-npm run build
+git pristine && npm install && npm run build
 npm pack
 npm publish <package.json>
 ```
