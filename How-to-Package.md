@@ -4,7 +4,7 @@ First ensure you have committed all the code.
 Then run unit-tests:
 
 ```sh
-git pristine && npm run install && npx jest --coverage
+git pristine && npm install && npx jest --coverage
 ```
 
 Update the package version:
