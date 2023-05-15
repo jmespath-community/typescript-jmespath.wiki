@@ -10,7 +10,7 @@ git pristine && npm install && npx jest --coverage
 Update the package version:
 
 ```sh
-npm update <minor|patch>
+npm version <minor|patch>
 ```
 
 Produce and publish the package:
