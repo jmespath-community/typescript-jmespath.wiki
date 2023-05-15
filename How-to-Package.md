@@ -22,4 +22,7 @@ npm publish <package.json>
 ```
 
 Compute the CDN _subresource integrity_ hash for web publishing:
+[https://www.srihash.org/](https://www.srihash.org/)
+
+
 
