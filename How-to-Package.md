@@ -20,3 +20,6 @@ git pristine && npm install && npm run build
 npm pack
 npm publish <package.json>
 ```
+
+Compute the CDN _subresource integrity_ hash for web publishing:
+
